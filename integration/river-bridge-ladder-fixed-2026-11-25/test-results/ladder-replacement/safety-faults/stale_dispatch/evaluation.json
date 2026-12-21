@@ -1,0 +1,8 @@
+{
+  "case": "stale_dispatch",
+  "passed": true,
+  "reason": "stale_participant_at_dispatch",
+  "process_exit": 2,
+  "native_starts": 0,
+  "verified_completions": 0
+}

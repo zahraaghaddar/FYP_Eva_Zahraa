@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a spare Catom finishes the ladder | VisibleSim</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1420;color:#f5f9ff;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:3vh 4vw}header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px}
+h1{margin:0;font-size:clamp(23px,2.55vw,36px);letter-spacing:-.035em}small{color:#6debd4;letter-spacing:.09em}
+p{color:#bdd0e2;margin:.5em 0 1.1em}.tour{display:grid;grid-template-columns:32% 1fr;gap:2vw;align-items:start}
+button{display:block;text-align:left;padding:15px;color:#b6cadd;background:none;cursor:pointer;width:100%;font:inherit;font-size:15px;border:0;border-left:3px solid #314155}
+button strong{display:block;font-size:17px;color:#f3f9ff;margin-bottom:4px}button:hover{background:#152436}
+button[aria-pressed=true]{background:#162e3b;border-color:#53efd0;color:#e0ecf5}
+button[aria-pressed=true] strong,a{color:#69ebd2}img{display:block;width:100%;height:auto;border-radius:6px}
+footer{border-top:1px solid #354555;margin-top:20px;padding-top:15px;color:#c0d0e3;font-size:14px}
+@media(max-width:900px){.tour{grid-template-columns:1fr}.tour a{grid-row:1}.controls{display:grid;grid-template-columns:1fr 1fr}button{padding:9px;font-size:14px}}
+</style>
+<main>
+<header><h1>How a spare Catom finishes the ladder</h1><small>VISIBLESIM &nbsp; / &nbsp; ZAHRAA &amp; EVA</small></header>
+<p>The demo starts with 38 Catoms in place, two assigned to the last rail and two in reserve. Select a step to see the simulation.</p>
+<section class="tour" aria-label="Four recorded stages">
+<div class="controls">
+<button aria-pressed="true" data-frame="failed"><strong>01 &nbsp; C26 reports a motor fault</strong>Look for the red ring on the floor. C26 can still send messages, but its motor cannot start.</button>
+<button aria-pressed="false" data-frame="assigned"><strong>02 &nbsp; C41 takes the assignment</strong>The coordinator checks connections and finds a route. The teal ring marks C41, the spare that can pair with C25.</button>
+<button aria-pressed="false" data-frame="climbing"><strong>03 &nbsp; The new pair climbs</strong>C25 and C41 take turns rotating. Each move needs clearance, source connectivity, partner and pivot approval, then attachment confirmation.</button>
+<button aria-pressed="false" data-frame="complete"><strong>04 &nbsp; C41 reaches the roof</strong>After 42 rotations the upper left rail is complete. The simulator verifies all 40 ladder positions and both roof contacts. C26 stays on the floor.</button>
+</div>
+<a href="screenshots/repair-failed.png" title="Open the full screenshot"><img src="screenshots/repair-failed.png" width="1200" height="850" alt="C26 reports a motor fault on the floor"></a>
+</section>
+<footer><b>What the tests showed</b> &nbsp; With the reserves swapped, C42 took the assignment. With no reserve, or a fault on an installed Catom, the team stopped before moving. In the <a href="ladder_replacement/evaluation.json">return test</a>, 42 reverse moves restored the starting positions, orientations and connections. This simulation checks geometry and communication. It does not establish physical load capacity.</footer>
+</main>
+<script>
+const buttons = document.querySelectorAll('button'), frame = document.querySelector('.tour a');
+for (const button of buttons) button.addEventListener('click', () => {
+  for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+  frame.href = 'screenshots/repair-' + button.dataset.frame + '.png';
+  frame.firstElementChild.src = frame.href;
+  frame.firstElementChild.alt = button.textContent;
+});
+</script>
+</html>

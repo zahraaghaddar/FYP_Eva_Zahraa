@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<world gridSize="18,14,12" windowSize="1400,900">
+  <camera target="300,200,115" thetaPhiDist="0,55,780" fov="40" near="10" far="5000"/>
+  <customization><motionDelay multiplier="8"/></customization>
+  <blockList color="90,170,230" blockSize="40,40,40">
+    <block position="3,5,4" orientation="0" color="240,70,60"/>
+    <block position="4,5,4" orientation="0" color="245,190,40"/>
+    <block position="5,3,4" orientation="0"/>
+    <block position="5,4,4" orientation="0"/>
+    <block position="5,5,4" orientation="0"/>
+    <block position="5,6,4" orientation="0"/>
+    <block position="5,7,4" orientation="0"/>
+    <block position="6,3,4" orientation="0"/>
+    <block position="6,4,4" orientation="0"/>
+    <block position="6,5,4" orientation="0"/>
+    <block position="6,6,4" orientation="0"/>
+    <block position="6,7,4" orientation="0"/>
+    <block position="7,3,4" orientation="0"/>
+    <block position="7,4,4" orientation="0"/>
+    <block position="7,5,4" orientation="0"/>
+    <block position="7,6,4" orientation="0"/>
+    <block position="7,7,4" orientation="0"/>
+    <block position="8,3,4" orientation="0"/>
+    <block position="8,4,4" orientation="0"/>
+    <block position="8,5,4" orientation="0"/>
+    <block position="8,6,4" orientation="0"/>
+    <block position="8,7,4" orientation="0"/>
+    <block position="9,3,4" orientation="0"/>
+    <block position="9,4,4" orientation="0"/>
+    <block position="9,5,4" orientation="0"/>
+    <block position="9,6,4" orientation="0"/>
+    <block position="9,7,4" orientation="0"/>
+    <block position="10,3,4" orientation="0"/>
+    <block position="10,4,4" orientation="0"/>
+    <block position="10,5,4" orientation="0"/>
+    <block position="10,6,4" orientation="0"/>
+    <block position="10,7,4" orientation="0"/>
+    <block position="11,3,4" orientation="0"/>
+    <block position="11,4,4" orientation="0"/>
+    <block position="11,5,4" orientation="0"/>
+    <block position="11,6,4" orientation="0"/>
+    <block position="11,7,4" orientation="0"/>
+    <block position="12,3,4" orientation="0"/>
+    <block position="12,4,4" orientation="0"/>
+    <block position="12,5,4" orientation="0"/>
+    <block position="12,6,4" orientation="0"/>
+    <block position="12,7,4" orientation="0"/>
+  </blockList>
+  <safeDetach mode="continuous"/>
+</world>
+

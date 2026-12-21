@@ -1,0 +1,49 @@
+{
+  "selections": [
+    "CLIMB_FRAME",
+    "BRIDGE"
+  ],
+  "verified_structures": [
+    "CLIMB_FRAME",
+    "BRIDGE"
+  ],
+  "native_pivots": 84,
+  "city_milestones": [],
+  "first_building_approach": null,
+  "crossing_row": null,
+  "crossing_rejections": {},
+  "far_bank_modules": null,
+  "recovered_bridge_modules": [],
+  "relay_fault": null,
+  "unauthorized_pivots": 0,
+  "roof_route_steps": null,
+  "roof_gaps": null,
+  "rendered_solid_clearance": null,
+  "front_deviation": null,
+  "routed_beyond_direct_range": 0,
+  "reverse_pivots": 42,
+  "restorations": 2,
+  "exact_original_cells": true,
+  "exact_original_orientations": true,
+  "physical_partner_breaks": 0,
+  "source_connectivity_checks": 84,
+  "partner_approvals": 84,
+  "support_approvals": 84,
+  "completion_confirmations": 84,
+  "wireless_receives": 4004,
+  "external_detachments": 23,
+  "release_rollbacks": 0,
+  "operator_use_confirmations": 2,
+  "automatic_route_confirmations": 0,
+  "outcome": "RESTORED",
+  "process_exit": 0,
+  "expected_marker": null,
+  "simulation_seed": 12345,
+  "input_sha256": {
+    "settings": "a007f4edd38d16ab3610ee73f95ea5b854a5bb74364a2ce856c93279416e4358",
+    "objective": "48572ba4462cf7e48c801c05bb209c61375ae88975927ecdd394f23393cce9bb",
+    "initial": "ef8e1a210eb3edf2753e123ec901a88f7951e0d7d6f33ccfffcb680d97c0f1f0",
+    "terrain": "5002477fd2776d8c7d6024a05d05ec7ef24474246a2aa647029fca22553191cf",
+    "controller": "9ccdb11f9eaba3e68b29e89bcc08d28af15eba8f0bd31d53570b4c6fcc30ae84"
+  }
+}

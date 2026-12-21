@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<world gridSize="20,16,10" windowSize="1400,900">
+  <camera target="75,60,8" thetaPhiDist="0,35,150" fov="40" near="1" far="3000"/>
+  <customization><motionDelay multiplier="2"/></customization>
+  <blockList color="90,170,230">
+    <block position="4,5,0" color="240,70,60"/>
+    <block position="5,5,0" color="245,190,40"/>
+    <block position="6,5,0" fixed="true"/>
+    <block position="7,5,0" fixed="true"/>
+    <block position="8,5,0" fixed="true"/>
+    <block position="9,5,0" fixed="true"/>
+    <block position="10,5,0" fixed="true"/>
+    <block position="11,5,0" fixed="true"/>
+  </blockList>
+  <!-- Alternating partner-supported sideways rotations: every target is z=0.
+       Both partners finish beside each other, away from the source; no ladder. -->
+  <safeDetach mode="paired" communication="true" showChecks="true">
+    <pair a="1" b="2" release="true"/>
+    <pair a="3" b="4"/><pair a="5" b="6"/><pair a="7" b="8"/>
+    <move module="1" x="5" y="6" z="0"/>
+    <move module="2" x="4" y="6" z="0"/>
+    <move module="1" x="4" y="7" z="0"/>
+    <move module="2" x="5" y="7" z="0"/>
+    <move module="1" x="5" y="8" z="0"/>
+    <move module="2" x="4" y="8" z="0"/>
+  </safeDetach>
+</world>

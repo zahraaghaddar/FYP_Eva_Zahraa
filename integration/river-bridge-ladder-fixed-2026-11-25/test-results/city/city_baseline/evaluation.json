@@ -1,0 +1,70 @@
+{
+  "selections": [
+    "LADDER"
+  ],
+  "verified_structures": [
+    "LADDER"
+  ],
+  "native_pivots": 2339,
+  "city_milestones": [
+    "river_detected",
+    "bridge_completed",
+    "far_bank",
+    "building_reached",
+    "ladder_completed",
+    "roof_route_verified"
+  ],
+  "first_building_approach": {
+    "module": 6,
+    "cell": [
+      53,
+      20,
+      0
+    ],
+    "pivot": 1459
+  },
+  "crossing_row": 21,
+  "crossing_rejections": {},
+  "far_bank_modules": 40,
+  "recovered_bridge_modules": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "relay_fault": null,
+  "unauthorized_pivots": 0,
+  "roof_route_steps": 19,
+  "roof_gaps": [
+    0.0,
+    0.0
+  ],
+  "rendered_solid_clearance": 0.0,
+  "front_deviation": 0.063242,
+  "routed_beyond_direct_range": 38,
+  "reverse_pivots": 0,
+  "restorations": 0,
+  "exact_original_cells": false,
+  "exact_original_orientations": false,
+  "physical_partner_breaks": 0,
+  "source_connectivity_checks": 2339,
+  "partner_approvals": 2339,
+  "support_approvals": 2339,
+  "completion_confirmations": 2339,
+  "wireless_receives": 190317,
+  "external_detachments": 761,
+  "release_rollbacks": 0,
+  "operator_use_confirmations": 0,
+  "automatic_route_confirmations": 1,
+  "outcome": "COMPLETED",
+  "process_exit": 0,
+  "expected_marker": "LADDER_COMPLETE",
+  "simulation_seed": 12345,
+  "input_sha256": {
+    "settings": "90cf1f079e08c60075fe0987e5d91ffe5160827d7c423ecac2a2971c722a0653",
+    "objective": "c48a332bbb22f895b8b08f0dab5cd2eb67c0e22b202822761642e2f0c9ff5a39",
+    "initial": "a33b32ab50c4efff285aee88170e0056dd37ed83e7ec466c68c82735bd87603e",
+    "terrain": "1a62a718fefbc9013baeb1f980aff7d18c06dcb268746630bca8eb5bc53916a8",
+    "controller": "3df4540f83b6aa04289ed3ef09f8ec270ef63c729c3eb223935357934ca91f3c"
+  }
+}

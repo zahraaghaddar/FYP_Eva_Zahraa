@@ -1,0 +1,26 @@
+[
+  {
+    "case": "normal_climb",
+    "passed": true,
+    "transactions_with_display_evidence": 23,
+    "native_starts": 23,
+    "verified_transactions": 23,
+    "attachment_pass_transactions": 23
+  },
+  {
+    "case": "missing_support_approval",
+    "passed": true,
+    "transactions_with_display_evidence": 1,
+    "native_starts": 0,
+    "verified_transactions": 0,
+    "attachment_pass_transactions": 0
+  },
+  {
+    "case": "stale_and_duplicate_messages",
+    "passed": true,
+    "transactions_with_display_evidence": 23,
+    "native_starts": 23,
+    "verified_transactions": 23,
+    "attachment_pass_transactions": 23
+  }
+]

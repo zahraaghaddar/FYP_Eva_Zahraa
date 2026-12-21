@@ -1,0 +1,32 @@
+[
+  {
+    "case": "stale_dispatch",
+    "passed": true,
+    "reason": "stale_participant_at_dispatch",
+    "process_exit": 2,
+    "native_starts": 0,
+    "verified_completions": 0
+  },
+  {
+    "case": "stop_before_dispatch",
+    "passed": true,
+    "reason": "injected_stop_before_dispatch",
+    "process_exit": 2,
+    "native_starts": 0,
+    "verified_completions": 0
+  },
+  {
+    "case": "arrival_orientation",
+    "passed": true,
+    "reason": "native_orientation_mismatch",
+    "process_exit": 2,
+    "native_starts": 1,
+    "verified_completions": 0
+  },
+  {
+    "case": "unfinished_exit",
+    "passed": true,
+    "process_exit": 3,
+    "native_starts": 0
+  }
+]

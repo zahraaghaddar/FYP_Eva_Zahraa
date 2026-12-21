@@ -1,0 +1,35 @@
+newmtl concrete
+Ka 0.25 0.25 0.27
+Kd 0.48 0.50 0.54
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl roofedge
+Ka 0.30 0.30 0.32
+Kd 0.58 0.60 0.64
+Ks 0.12 0.12 0.12
+Ns 18
+
+newmtl obstacle_teal
+Ka 0.05 0.35 0.38
+Kd 0.08 0.72 0.78
+Ks 0.20 0.35 0.35
+Ns 24
+
+newmtl obstacle_purple
+Ka 0.28 0.08 0.38
+Kd 0.62 0.20 0.85
+Ks 0.35 0.20 0.45
+Ns 24
+
+newmtl obstacle_orange
+Ka 0.38 0.14 0.03
+Kd 0.90 0.36 0.06
+Ks 0.35 0.20 0.08
+Ns 24
+
+newmtl obstacle_green
+Ka 0.08 0.32 0.12
+Kd 0.18 0.72 0.28
+Ks 0.18 0.35 0.18
+Ns 24

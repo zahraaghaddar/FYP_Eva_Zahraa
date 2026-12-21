@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Final rail checkpoint. The 38 installed poses come from city pivot 2271.
+     C25/C26 and reserve C41/C42 start on the floor with connected neighbors. -->
+<world gridSize="72,46,22" windowSize="1200,850">
+  <task objective="ACCESS_DISCOVERED_SITES" mission="ladderRepair" radioRouting="coordinatorTree" entry="49,21,0" expectedSites="1" availableModules="42" traveler="routeProbe" sensorRange="8" wirelessRange="22" ladderProfile="full"/>
+  <customization><motionDelay multiplier="0.42"/></customization>
+  <camera target="575,219,40" thetaPhiDist="-17,17,243" fov="42" near="1" far="2500"/>
+  <environment>
+    <solid min="59,27,0" max="63,32,13"/>
+    <solid min="51,22,0" max="53,24,3"/>
+    <accessSite position="59,27,14"/>
+    <motorFailure module="26"/>
+  </environment>
+  <blockList color="20,130,255" blockSize="10,10,10">
+    <block position="60,23,7" orientation="4"/>
+    <block position="60,23,6" orientation="6"/>
+    <block position="56,23,7" orientation="2"/>
+    <block position="56,23,6" orientation="5"/>
+    <block position="53,20,1" orientation="8"/>
+    <block position="53,20,0" orientation="1"/>
+    <block position="57,20,1" orientation="7"/>
+    <block position="57,20,0" orientation="7"/>
+    <block position="57,21,2" orientation="1"/>
+    <block position="58,21,2" orientation="9"/>
+    <block position="54,21,3" orientation="8"/>
+    <block position="54,21,2" orientation="1"/>
+    <block position="56,21,2" orientation="6"/>
+    <block position="55,21,2" orientation="9"/>
+    <block position="59,22,4" orientation="3"/>
+    <block position="58,21,3" orientation="2"/>
+    <block position="59,22,5" orientation="0"/>
+    <block position="58,22,5" orientation="10"/>
+    <block position="55,22,5" orientation="9"/>
+    <block position="55,22,4" orientation="10"/>
+    <block position="57,22,5" orientation="6"/>
+    <block position="56,22,5" orientation="1"/>
+    <block position="63,26,13" orientation="7"/>
+    <block position="63,26,12" orientation="11"/>
+    <block position="54,17,0" orientation="0"/>
+    <block position="54,16,0" orientation="0"/>
+    <block position="59,25,11" orientation="5"/>
+    <block position="60,25,11" orientation="8"/>
+    <block position="58,25,10" orientation="3"/>
+    <block position="58,25,11" orientation="2"/>
+    <block position="61,25,11" orientation="10"/>
+    <block position="62,25,11" orientation="5"/>
+    <block position="62,25,10" orientation="1"/>
+    <block position="61,24,9" orientation="8"/>
+    <block position="59,24,8" orientation="10"/>
+    <block position="58,24,8" orientation="10"/>
+    <block position="57,24,9" orientation="7"/>
+    <block position="57,24,8" orientation="4"/>
+    <block position="61,24,8" orientation="6"/>
+    <block position="60,24,8" orientation="7"/>
+    <block position="55,17,0" orientation="0"/>
+    <block position="55,16,0" orientation="0"/>
+  </blockList>
+</world>

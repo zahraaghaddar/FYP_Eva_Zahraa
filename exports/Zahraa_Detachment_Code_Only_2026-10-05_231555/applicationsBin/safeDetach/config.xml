@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<world gridSize="12,12,12">
+  <camera target="160,160,100" direction="-30,25,500"/>
+  <blockList color="90,170,230" blockSize="40,40,40">
+    <block position="3,5,4" orientation="0"/>
+    <block position="4,5,4" orientation="0"/>
+    <block position="5,5,4" orientation="0"/>
+    <block position="6,5,4" orientation="0"/>
+    <block position="7,5,4" orientation="0"/>
+  </blockList>
+  <safeDetach mode="detach"/>
+</world>

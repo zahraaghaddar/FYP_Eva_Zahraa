@@ -1,0 +1,49 @@
+{
+  "selections": [
+    "BRIDGE"
+  ],
+  "verified_structures": [
+    "BRIDGE"
+  ],
+  "native_pivots": 32,
+  "city_milestones": [],
+  "first_building_approach": null,
+  "crossing_row": null,
+  "crossing_rejections": {},
+  "far_bank_modules": null,
+  "recovered_bridge_modules": [],
+  "relay_fault": null,
+  "unauthorized_pivots": 0,
+  "roof_route_steps": null,
+  "roof_gaps": null,
+  "rendered_solid_clearance": null,
+  "front_deviation": null,
+  "routed_beyond_direct_range": 0,
+  "reverse_pivots": 13,
+  "restorations": 0,
+  "exact_original_cells": false,
+  "exact_original_orientations": false,
+  "physical_partner_breaks": 0,
+  "source_connectivity_checks": 33,
+  "partner_approvals": 32,
+  "support_approvals": 32,
+  "completion_confirmations": 32,
+  "wireless_receives": 861,
+  "external_detachments": 11,
+  "release_rollbacks": 0,
+  "operator_use_confirmations": 1,
+  "automatic_route_confirmations": 0,
+  "native_motion_statistic": 32,
+  "processed_messages": 5700,
+  "outcome": "BLOCKED",
+  "process_exit": 2,
+  "expected_marker": "native_grant_revalidation_failed",
+  "simulation_seed": 12345,
+  "input_sha256": {
+    "settings": "a007f4edd38d16ab3610ee73f95ea5b854a5bb74364a2ce856c93279416e4358",
+    "objective": "8e10d062318d0808b177fe7c6d71c676f61ebf5182ceeab71a373671335c3f86",
+    "initial": "ef8e1a210eb3edf2753e123ec901a88f7951e0d7d6f33ccfffcb680d97c0f1f0",
+    "terrain": "8eda9b31fbdbda482a52ccf9f4a7e36267385d8d36063b3628bf14bc8d06c13b",
+    "controller": "4879767a03577139375988b9cbe8a9129f087b822601291713187c6bb7bd51c9"
+  }
+}

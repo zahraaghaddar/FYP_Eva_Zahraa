@@ -1,0 +1,42 @@
+[
+  {
+    "case": "stale_scene",
+    "passed": true,
+    "expected": "STALE_PARTICIPANT"
+  },
+  {
+    "case": "occupied_target",
+    "passed": true,
+    "expected": "TARGET_OCCUPIED"
+  },
+  {
+    "case": "out_of_bounds",
+    "passed": true,
+    "expected": "TARGET_OUT_OF_BOUNDS"
+  },
+  {
+    "case": "pair_separated",
+    "passed": true,
+    "expected": "PAIR_SEPARATED"
+  },
+  {
+    "case": "pivot_busy",
+    "passed": true,
+    "expected": "DETACH_GUARD_TIMEOUT"
+  },
+  {
+    "case": "drop_ready",
+    "passed": true,
+    "expected": "DETACH_GUARD_TIMEOUT"
+  },
+  {
+    "case": "arrival_mismatch",
+    "passed": true,
+    "expected": "DETACH_GUARD_ARRIVAL_MISMATCH"
+  },
+  {
+    "case": "duplicate_dispatch",
+    "passed": true,
+    "expected": ""
+  }
+]

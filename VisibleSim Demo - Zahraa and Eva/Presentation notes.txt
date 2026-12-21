@@ -1,0 +1,92 @@
+﻿VisibleSim  |  ZAHRAA & EVA
+Feature guide for the final-year project
+
+Open Start here.html to choose a clip. Quick tour.mp4 covers all eight topics in about 42 seconds.
+The numbered videos are silent, captioned replays drawn from saved simulator events. The timing is compressed and the arcs between recorded cells are illustrative. The separate VisibleSim recordings show the actual simulator at increased playback speed.
+
+The city sequence is 01, 02 and 08. The other clips isolate individual tests.
+A Catom is one spherical robot. A pivot is the supporting Catom that another module rotates around.
+
+01 RIVER CROSSING  |  13 seconds
+Four Catoms become a temporary bridge. The other 36 cross, then the bridge team follows.
+Watch the orange Catoms span the river, then rejoin the line on the other bank.
+
+What to say
+We reuse the bridge modules. The coordinator checks that all 40 Catoms reached the far bank before starting the ladder.
+
+40 of 40 across
+
+
+02 LADDER FORMATION  |  13 seconds
+The same 40 Catoms form two blue rails and four gold rungs against the building.
+Count three gold Catoms in each rung. Look at the two rail tips touching the roof.
+
+What to say
+The simulator checks the positions and connectors, then finds a 19-step path to the roof for a point-sized traveler. Physical load capacity remains untested.
+
+28 rail Catoms and 12 rung Catoms
+
+
+03 SAFE DETACHMENT  |  9 seconds
+C8 rotates around C7 while the remaining six Catoms stay connected. C7 acts as partner and pivot.
+Follow the first rotation. The attachment row stays on WAIT until the arrival and both connection confirmations are checked.
+
+What to say
+We check the path and the remaining group before movement. C7 gives two separate approvals. After the rotation, the coordinator checks the position, orientation and connector replies.
+
+Five checks pass
+
+
+04 MISSING APPROVAL  |  8 seconds
+This test withholds the support reply. The partner approves, but C8 still waits.
+Compare the green partner approval with the red pivot check. C8 stays in place.
+
+What to say
+A clear path alone cannot authorize a move. If the support reply is missing when the timer expires, the coordinator stops the attempt.
+
+0 rotations started
+
+
+05 MOVING BARRIER  |  11 seconds
+A moving barrier occupies the next cell. The Catoms hold their positions until a fresh observation confirms clearance.
+Watch the orange barrier move away. In the guided simulator demo, Enter releases it. The controller still checks the cell again.
+
+What to say
+When an obstacle is temporary, the team can wait and reuse its route. Fresh clearance and approvals are required before it moves.
+
+19 rotations and a verified bridge
+
+
+06 AUTOMATIC DETOUR  |  13 seconds
+A barrier stays in place after the first four rotations. The coordinator cancels the blocked fifth move and requests another path.
+The teal path goes around the obstacle. The destination on the far bank stays the same.
+
+What to say
+The new plan replaces 15 remaining moves with 16. Including the first four, the bridge took 20 rotations. Each new move still needed safety checks.
+
+16 detour rotations, 20 total
+
+
+07 CATOM REPLACEMENT  |  13 seconds
+This separate test starts with 38 Catoms installed, two assigned to finish the ladder and two in reserve. C26 reports a simulated motor fault before departure.
+Follow C41 from the floor to the upper rail. C26 stays red on the ground. C25 keeps its assignment.
+
+What to say
+The coordinator checks which spare can partner with C25 and reach the missing position. Swapping the reserves made it select C42 instead. With no spare or a fault on an installed Catom, the team stopped.
+
+42 rotations to complete the ladder
+
+
+08 SAFE RETURN  |  14 seconds
+After the roof route check, a test command requests a return. The team takes the ladder down, rebuilds the bridge and crosses back.
+The last four Catoms recover the bridge. At the end, all 40 are in their original line.
+
+What to say
+We store each completed rotation and recheck its reverse before executing it. Fresh reports confirm the starting cells, orientations and connector links. A changed or blocked return route can stop the process.
+
+2,339 reverse rotations
+
+
+SCREENSHOT NOTES
+The return screenshots show the smaller eight-Catom detour test. The illustrated return clip uses the full 40-Catom city run.
+The safety recording continues into a small climbing frame after the first rotation. It is a separate test from the full city ladder.

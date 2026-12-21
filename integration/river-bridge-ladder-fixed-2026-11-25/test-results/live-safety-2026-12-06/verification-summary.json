@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-06",
+  "runtime_cases_passed": 8,
+  "display_cases": [
+    {
+      "case": "normal_climb",
+      "passed": true,
+      "transactions_with_display_evidence": 23,
+      "native_starts": 23,
+      "verified_transactions": 23,
+      "attachment_pass_transactions": 23
+    },
+    {
+      "case": "missing_support_approval",
+      "passed": true,
+      "transactions_with_display_evidence": 1,
+      "native_starts": 0,
+      "verified_transactions": 0,
+      "attachment_pass_transactions": 0
+    },
+    {
+      "case": "stale_and_duplicate_messages",
+      "passed": true,
+      "transactions_with_display_evidence": 23,
+      "native_starts": 23,
+      "verified_transactions": 23,
+      "attachment_pass_transactions": 23
+    }
+  ],
+  "dispatch_and_arrival_cases": [
+    {
+      "case": "stale_dispatch",
+      "passed": true,
+      "reason": "stale_participant_at_dispatch",
+      "process_exit": 2,
+      "native_starts": 0,
+      "verified_completions": 0
+    },
+    {
+      "case": "stop_before_dispatch",
+      "passed": true,
+      "reason": "injected_stop_before_dispatch",
+      "process_exit": 2,
+      "native_starts": 0,
+      "verified_completions": 0
+    },
+    {
+      "case": "arrival_orientation",
+      "passed": true,
+      "reason": "native_orientation_mismatch",
+      "process_exit": 2,
+      "native_starts": 1,
+      "verified_completions": 0
+    },
+    {
+      "case": "unfinished_exit",
+      "passed": true,
+      "process_exit": 3,
+      "native_starts": 0
+    }
+  ],
+  "mission_return": {
+    "native_pivots": 84,
+    "reverse_pivots": 42,
+    "exact_original_cells": true,
+    "exact_original_orientations": true,
+    "outcome": "RESTORED"
+  },
+  "gui_checks": {
+    "normal_native_pivots": 23,
+    "normal_verified": true,
+    "missing_support_blocked": true,
+    "missing_support_native_starts": 0
+  },
+  "captures": {
+    "wait": {
+      "file": "test-results/live-safety-2026-12-06/screenshots/safety-wait.png",
+      "width": 1200,
+      "height": 850,
+      "frame_time": "# time: 2602:704",
+      "source": "applicationsBin/safety-display-run.MKOWjd/safety-wait.ppm"
+    },
+    "pass": {
+      "file": "test-results/live-safety-2026-12-06/screenshots/safety-pass.png",
+      "width": 1200,
+      "height": 850,
+      "frame_time": "# time: 3274:448",
+      "source": "applicationsBin/safety-display-run.MKOWjd/safety-pass.ppm"
+    },
+    "blocked": {
+      "file": "test-results/live-safety-2026-12-06/screenshots/safety-blocked.png",
+      "width": 1200,
+      "height": 850,
+      "frame_time": "# time: 4601:0",
+      "source": "applicationsBin/safety-display-blocked-2026-12-06/safety-blocked.ppm"
+    }
+  },
+  "sha256": {
+    "applicationsSrc/catoms3DLadderPairs/AutonomousAssembly.cpp": "8fd1c232d4f710657a73f1ab91ce9993b878c70860c7de03c2aa4459abc4d404",
+    "applicationsSrc/catoms3DLadderPairs/liveSafety.h": "5a42b543da7afefcab0a0eb1e7c54c99fc6cda8a5ecc45e935bdbcdce0c75a31",
+    "applicationsSrc/catoms3DLadderPairs/liveSafetyRender.h": "ab1720205de7ef78b02854be99d5ea242fbdf0819d8090b6c52e2c2d45a9f322",
+    "applicationsSrc/catoms3DLadderPairs/liveSafetyRender.cpp": "b1bef0194e40c104babbc2088df0b85049cd47321bee3e208134d06f062174a7",
+    "applicationsBin/catoms3DLadderPairs/catoms3DLadderPairs": "a5088165416ba234f40b3118cb23b59ed15d023d5c05565a7ab23fab239f68df"
+  }
+}

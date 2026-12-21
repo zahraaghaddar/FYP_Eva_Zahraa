@@ -1,0 +1,8 @@
+{
+  "case": "arrival_orientation",
+  "passed": true,
+  "reason": "native_orientation_mismatch",
+  "process_exit": 2,
+  "native_starts": 1,
+  "verified_completions": 0
+}

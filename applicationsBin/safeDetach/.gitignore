@@ -1,0 +1,7 @@
+safeDetach
+connectivity_test
+controller_test
+detachment_fault_test
+*.log
+*.xml.backup
+core

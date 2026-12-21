@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<world gridSize="12,12,12" windowSize="1400,900">
+  <camera target="200,200,125" thetaPhiDist="0,25,500" fov="40" near="10" far="3000" />
+  <customization>
+    <motionDelay multiplier="8" />
+  </customization>
+  <blockList color="90,170,230" blockSize="40,40,40">
+    <block position="3,5,4" orientation="12" color="240,70,60" />
+    <block position="4,5,4" orientation="12" color="245,190,40" fixed="true" />
+    <block position="5,5,4" orientation="12" fixed="true" />
+    <block position="6,5,4" orientation="12" fixed="true" />
+    <block position="7,5,4" orientation="12" fixed="true" />
+  </blockList>
+  <safeDetach mode="detach">
+    <move module="1" x="3" y="5" z="5" />
+  </safeDetach>
+</world>

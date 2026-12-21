@@ -1,0 +1,47 @@
+{
+  "selections": [
+    "NO_CONSTRUCTION"
+  ],
+  "verified_structures": [
+    "NO_CONSTRUCTION"
+  ],
+  "native_pivots": 0,
+  "city_milestones": [],
+  "first_building_approach": null,
+  "crossing_row": null,
+  "crossing_rejections": {},
+  "far_bank_modules": null,
+  "recovered_bridge_modules": [],
+  "relay_fault": null,
+  "unauthorized_pivots": 0,
+  "roof_route_steps": null,
+  "roof_gaps": null,
+  "rendered_solid_clearance": null,
+  "front_deviation": null,
+  "routed_beyond_direct_range": 0,
+  "reverse_pivots": 0,
+  "restorations": 0,
+  "exact_original_cells": true,
+  "exact_original_orientations": true,
+  "physical_partner_breaks": 0,
+  "source_connectivity_checks": 0,
+  "partner_approvals": 0,
+  "support_approvals": 0,
+  "completion_confirmations": 0,
+  "wireless_receives": 140,
+  "external_detachments": 0,
+  "release_rollbacks": 0,
+  "operator_use_confirmations": 0,
+  "automatic_route_confirmations": 0,
+  "outcome": "WAIT_PURPOSE",
+  "process_exit": 0,
+  "expected_marker": "VERIFY strategy=NO_CONSTRUCTION",
+  "simulation_seed": 12345,
+  "input_sha256": {
+    "settings": "a007f4edd38d16ab3610ee73f95ea5b854a5bb74364a2ce856c93279416e4358",
+    "objective": "8e10d062318d0808b177fe7c6d71c676f61ebf5182ceeab71a373671335c3f86",
+    "initial": "ef8e1a210eb3edf2753e123ec901a88f7951e0d7d6f33ccfffcb680d97c0f1f0",
+    "terrain": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "controller": "3df4540f83b6aa04289ed3ef09f8ec270ef63c729c3eb223935357934ca91f3c"
+  }
+}

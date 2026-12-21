@@ -1,0 +1,19 @@
+<world gridSize="24,20,8" windowSize="1200,850">
+  <task objective="ACCESS_DISCOVERED_SITES" entry="3,4,0" expectedSites="1" availableModules="8" sensorRange="8" wirelessRange="6" />
+  <customization><motionDelay multiplier="0.05" /></customization>
+  <camera target="70,65,10" directionSpherical="-40,30,260" angle="45" near="1" far="1500" />
+  <environment>
+    <gap min="10,0,0" max="11,19,0" />
+    <accessSite position="13,5,0" />
+  <movingObstacle parked="8,0,0" blocking="8,4,0" afterPivots="7" response="reroute" travelMs="300" holdMs="500" guided="true" /></environment>
+  <blockList color="20,130,255" blockSize="10,10,10">
+    <block position="2,5,0" />
+    <block position="3,5,0" />
+    <block position="4,5,0" />
+    <block position="5,5,0" />
+    <block position="6,5,0" />
+    <block position="7,5,0" />
+    <block position="8,5,0" />
+    <block position="9,5,0" />
+  </blockList>
+</world>

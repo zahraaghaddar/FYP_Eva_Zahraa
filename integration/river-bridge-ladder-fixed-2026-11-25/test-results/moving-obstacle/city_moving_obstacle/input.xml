@@ -1,0 +1,56 @@
+<world gridSize="72,46,22" windowSize="1200,850">
+  <task objective="ACCESS_DISCOVERED_SITES" mission="cityRiver" radioRouting="coordinatorTree" entry="42,21,0" expectedSites="1" availableModules="40" traveler="routeProbe" sensorRange="24" wirelessRange="18" ladderProfile="full" />
+  <customization>
+    <motionDelay multiplier="0.2" />
+  </customization>
+  <camera target="355,225,55" directionSpherical="-60,30,820" angle="45" near="1" far="2500" />
+  <spotlight target="450,225,55" directionSpherical="-35,65,700" angle="65" />
+  <environment>
+    <gap min="44,0,0" max="45,45,0" />
+    <solid min="59,27,0" max="63,32,13" />
+    <solid min="51,22,0" max="53,24,3" />
+    <accessSite position="59,27,14" />
+  <movingObstacle parked="42,15,0" blocking="42,21,0" afterPivots="0" travelMs="300" holdMs="500" /></environment>
+  <blockList color="20,130,255" blockSize="10,10,10">
+    <block position="43,22,0" />
+    <block position="42,22,0" />
+    <block position="41,22,0" />
+    <block position="40,22,0" />
+    <block position="39,22,0" />
+    <block position="38,22,0" />
+    <block position="37,22,0" />
+    <block position="36,22,0" />
+    <block position="35,22,0" />
+    <block position="34,22,0" />
+    <block position="33,22,0" />
+    <block position="32,22,0" />
+    <block position="31,22,0" />
+    <block position="30,22,0" />
+    <block position="29,22,0" />
+    <block position="28,22,0" />
+    <block position="27,22,0" />
+    <block position="26,22,0" />
+    <block position="25,22,0" />
+    <block position="24,22,0" />
+    <block position="23,22,0" />
+    <block position="22,22,0" />
+    <block position="21,22,0" />
+    <block position="20,22,0" />
+    <block position="19,22,0" />
+    <block position="18,22,0" />
+    <block position="17,22,0" />
+    <block position="16,22,0" />
+    <block position="15,22,0" />
+    <block position="14,22,0" />
+    <block position="13,22,0" />
+    <block position="12,22,0" />
+    <block position="11,22,0" />
+    <block position="10,22,0" />
+    <block position="9,22,0" />
+    <block position="8,22,0" />
+    <block position="7,22,0" />
+    <block position="6,22,0" />
+    <block position="5,22,0" />
+    <block position="4,22,0" />
+  </blockList>
+</world>

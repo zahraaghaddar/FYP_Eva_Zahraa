@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VisibleSim · Zahraa & Eva</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f4;color:#14293d;font:16px/1.54 'Segoe UI',Arial,sans-serif}main{width:min(1460px,94vw);margin:auto;padding:22px 0 36px}button,a{font:inherit;cursor:pointer}button{border:0}button:focus-visible,a:focus-visible{outline:3px solid #19a38c;outline-offset:3px}a{color:#036a5b;text-decoration-thickness:1px;text-underline-offset:4px}header,nav,.modes,.top,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{margin:0 0 23px;border-bottom:1px solid #d5dedf;padding-bottom:17px}.mark{display:flex;gap:12px;align-items:center}.mark svg{flex-shrink:0}.brand{font-size:21px;font-weight:730;letter-spacing:-.55px}.mark small{display:block;color:#546572;font-size:13px}nav a{font-size:14px;font-weight:600}nav button{background:#0e7566;color:#fff;border-radius:8px;padding:10px 17px;font-weight:650}nav button:hover{background:#07584b}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(292px,24%);gap:30px}
+video{display:block;background:#08131f;width:100%;aspect-ratio:16/9;border-radius:13px;object-fit:contain}h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,2.5vw,35px);letter-spacing:-1px;line-height:1.22}h2{font-size:18px;letter-spacing:-.25px}#info{margin:7px 0 19px;color:#42556a;max-width:85ch}#chapters{display:grid;gap:6px}.top{padding:1px 0 14px}.muted{font-size:14px;color:#5b697a}.chapter{width:100%;text-align:left;display:flex;align-items:center;gap:10px;padding:9px;border-radius:10px;background:transparent;border:1px solid transparent;color:inherit}.chapter:hover{background:#e7efee}.chapter[aria-current=true]{background:#def2ea;border-color:#90cbbb}.chapter img{border-radius:5px;width:31%;height:auto;aspect-ratio:16/9;object-fit:cover}.chapter strong{display:block;font-size:15px;line-height:1.25}.chapter span{color:#546a7b;font-size:12px}.modes{margin:13px 0 18px;font-size:14px;gap:10px}.modes div{display:flex;gap:6px}.modes button{color:#425867;background:#e4e9ea;padding:6px 11px;border-radius:7px}.modes button[aria-pressed=true]{background:#173449;color:white}
+.result{color:#006f60;font-weight:650;font-size:15px}.notes{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;border-top:1px solid #ced9dc;padding:18px 0 25px}.notes h3{font-size:14px;letter-spacing:.04em;color:#0a7064;margin-bottom:4px}.notes p{font-size:15.5px}.evidence{border-top:1px solid #ced9dc;padding-top:17px}#photos{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0}#photos a{display:block;width:min(200px,46%);font-size:13px}#photos img{width:100%;aspect-ratio:24/17;object-fit:contain;display:block;background:#0e1d2b;border-radius:6px;margin-bottom:6px}aside p{margin-top:18px;color:#546573;font-size:14px;line-height:1.65}footer{margin-top:24px;border-top:1px solid #cbd8dc;padding-top:17px;color:#586777;font-size:14px}footer p{max-width:100ch}#extra{font-size:14px;color:#5b6875}#extra:empty{display:none}
+@media(max-width:900px){.layout{grid-template-columns:1fr;gap:20px}#chapters{grid-template-columns:repeat(2,1fr)}aside{grid-row:2}.chapter{padding:6px}.chapter img{display:none}.notes{gap:14px}main{padding:13px 0}.modes button{font-size:13px}header{gap:12px;margin-bottom:14px}}
+@media(max-width:560px){.notes{grid-template-columns:1fr}.chapter strong{font-size:13px}.chapter{background:#eaf0f0}video{border-radius:6px}nav{width:100%}.modes{margin:8px 0 14px}nav button{font-size:14px}}
+.screen{overflow:hidden;border-radius:13px;background:#08131f}.screen video{cursor:pointer;border-radius:0}.bar{display:flex;gap:12px;padding:10px 14px;align-items:center;background:#13283a;color:#dbeaf8;font-size:13px;font-variant-numeric:tabular-nums}.bar input{flex:1;min-width:25px;accent-color:#4bebcb;cursor:pointer}.bar button{background:transparent;color:white;font-weight:600;padding:5px}.bar #play{min-width:68px;text-align:left;color:#72f5d9}.bar button:hover{color:#4bebcb}.screen:fullscreen{display:flex;flex-direction:column;justify-content:center}.screen:fullscreen video{height:calc(100vh - 54px);object-fit:contain}.screen:fullscreen .bar{width:100%}
+@media(max-width:580px){.bar{gap:6px;padding:8px;font-size:12px}.bar #play{min-width:50px}.bar #expand{font-size:0}.bar #expand:after{content:'⛶';font-size:18px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mark"><svg viewBox="0 0 44 44" width="45" height="45" aria-hidden="true"><g stroke="#356678" stroke-width="3" fill="none"><path d="M11 12L34 13L22 33Z"/></g><circle cx="11" cy="12" r="9" fill="#127668"/><circle cx="34" cy="13" r="8" fill="#2580bc"/><circle cx="22" cy="33" r="9" fill="#e5a439"/></svg>
+<div><div class="brand">VisibleSim &nbsp;·&nbsp; Catoms in motion</div><small>Zahraa &amp; Eva &nbsp; / &nbsp; Final-year project</small></div></div>
+<nav><a href="Presentation notes.txt">Presentation notes</a><button id="tour">▶ &nbsp; Quick tour &nbsp;·&nbsp; 42s</button></nav>
+</header>
+<div class="layout">
+<article>
+<div class="screen" id="screen">
+<video id="player" playsinline preload="metadata" aria-label="Selected demonstration"></video>
+<div class="bar">
+<button id="play" type="button">▶ Play</button>
+<input type="range" aria-label="Video position" id="seek" value="0" min="0" max="1000">
+<span id="clock"></span>
+<button type="button" id="expand" aria-label="Toggle full screen">Full screen</button>
+</div></div>
+<div class="modes"><div><button id="replay" aria-pressed="true">Explained replay</button><button id="direct" aria-pressed="false">VisibleSim recording</button></div><a id="image" target="_blank" rel="noopener">Open image ↗</a></div>
+<div class="top" style="padding-bottom:5px"><h1 id="heading"></h1><div id="result" class="result"></div></div>
+<p id="info"></p>
+<div class="notes"><section><h3>WHAT TO WATCH</h3><p id="watch"></p></section><section><h3>WHAT TO SAY</h3><p id="say"></p></section></div>
+<section class="evidence"><h2>Simulator screenshots</h2><p id="extra"></p><div id="photos"></div></section>
+</article>
+<aside><div class="top"><h2>Choose a feature</h2><span class="muted">8 short clips</span></div><div id="chapters"></div>
+<p><b>Full city mission</b><br>Play 01, 02 and 08 in order. The other clips show separate tests of the safety and recovery features.</p>
+<p><b>Two terms to know</b><br>A Catom is one spherical robot. A pivot is the supporting Catom that another module rotates around.</p></aside>
+</div>
+<footer><p>The explained replays use recorded simulator events. Timing is compressed and the motion between recorded positions is illustrated. The VisibleSim recordings show the simulator itself at increased speed. All clips are silent.</p><a href="Quick tour.mp4">Open the tour as an MP4 ↗</a></footer>
+</main>
+<script>
+const clips=[{"name": "01 River crossing", "title": "River crossing", "dur": 13, "poster": "Images/01 River crossing.png", "explain": "Four Catoms become a temporary bridge. The other 36 cross, then the bridge team follows.", "watch": "Watch the orange Catoms span the river, then rejoin the line on the other bank.", "say": "We reuse the bridge modules. The coordinator checks that all 40 Catoms reached the far bank before starting the ladder.", "result": "40 of 40 across", "raw": "", "shots": [["Starting line", "Simulator screenshots/01a Starting line.png"], ["Bridge span", "Simulator screenshots/01b Bridge span.png"], ["Far bank", "Simulator screenshots/01c Far bank.png"]], "file": "Videos/01 River crossing.mp4"}, {"name": "02 Ladder formation", "title": "Ladder formation", "dur": 13, "poster": "Images/02 Ladder formation.png", "explain": "The same 40 Catoms form two blue rails and four gold rungs against the building.", "watch": "Count three gold Catoms in each rung. Look at the two rail tips touching the roof.", "say": "The simulator checks the positions and connectors, then finds a 19-step path to the roof for a point-sized traveler. Physical load capacity remains untested.", "result": "28 rail Catoms and 12 rung Catoms", "raw": "", "shots": [["Front view", "Simulator screenshots/02a Front view.png"], ["Building view", "Simulator screenshots/02b Building view.png"]], "file": "Videos/02 Ladder formation.mp4"}, {"name": "03 Safe detachment", "title": "Safe detachment", "dur": 9, "poster": "Images/03 Safe detachment.png", "explain": "C8 rotates around C7 while the remaining six Catoms stay connected. C7 acts as partner and pivot.", "watch": "Follow the first rotation. The attachment row stays on WAIT until the arrival and both connection confirmations are checked.", "say": "We check the path and the remaining group before movement. C7 gives two separate approvals. After the rotation, the coordinator checks the position, orientation and connector replies.", "result": "Five checks pass", "raw": "VisibleSim recordings/03 Safe detachment.mp4", "shots": [["Pending checks", "Simulator screenshots/03a Pending checks.png"], ["Approved move", "Simulator screenshots/03b Approved move.png"]], "file": "Videos/03 Safe detachment.mp4"}, {"name": "04 Missing approval", "title": "Missing approval", "dur": 8, "poster": "Images/04 Missing approval.png", "explain": "This test withholds the support reply. The partner approves, but C8 still waits.", "watch": "Compare the green partner approval with the red pivot check. C8 stays in place.", "say": "A clear path alone cannot authorize a move. If the support reply is missing when the timer expires, the coordinator stops the attempt.", "result": "0 rotations started", "raw": "", "shots": [["Support timeout", "Simulator screenshots/04a Support timeout.png"]], "file": "Videos/04 Missing approval.mp4"}, {"name": "05 Moving barrier", "title": "Temporary barrier", "dur": 11, "poster": "Images/05 Moving barrier.png", "explain": "A moving barrier occupies the next cell. The Catoms hold their positions until a fresh observation confirms clearance.", "watch": "Watch the orange barrier move away. In the guided simulator demo, Enter releases it. The controller still checks the cell again.", "say": "When an obstacle is temporary, the team can wait and reuse its route. Fresh clearance and approvals are required before it moves.", "result": "19 rotations and a verified bridge", "raw": "VisibleSim recordings/05 Moving barrier.mp4", "shots": [["Waiting for clearance", "Simulator screenshots/05a Waiting for clearance.png"]], "file": "Videos/05 Moving barrier.mp4"}, {"name": "06 Automatic detour", "title": "Automatic detour", "dur": 13, "poster": "Images/06 Automatic detour.png", "explain": "A barrier stays in place after the first four rotations. The coordinator cancels the blocked fifth move and requests another path.", "watch": "The teal path goes around the obstacle. The destination on the far bank stays the same.", "say": "The new plan replaces 15 remaining moves with 16. Including the first four, the bridge took 20 rotations. Each new move still needed safety checks.", "result": "16 detour rotations, 20 total", "raw": "VisibleSim recordings/06 Automatic detour.mp4", "shots": [["Occupied cell", "Simulator screenshots/06a Occupied cell.png"], ["New route", "Simulator screenshots/06b New route.png"], ["Goal reached", "Simulator screenshots/06c Goal reached.png"]], "file": "Videos/06 Automatic detour.mp4"}, {"name": "07 Catom replacement", "title": "Catom replacement", "dur": 13, "poster": "Images/07 Catom replacement.png", "explain": "This separate test starts with 38 Catoms installed, two assigned to finish the ladder and two in reserve. C26 reports a simulated motor fault before departure.", "watch": "Follow C41 from the floor to the upper rail. C26 stays red on the ground. C25 keeps its assignment.", "say": "The coordinator checks which spare can partner with C25 and reach the missing position. Swapping the reserves made it select C42 instead. With no spare or a fault on an installed Catom, the team stopped.", "result": "42 rotations to complete the ladder", "raw": "VisibleSim recordings/07 Catom replacement.mp4", "shots": [["Motor fault", "Simulator screenshots/07a Motor fault.png"], ["Spare selected", "Simulator screenshots/07b Spare selected.png"], ["Climb", "Simulator screenshots/07c Climb.png"], ["Final attachment", "Simulator screenshots/07d Final attachment.png"]], "file": "Videos/07 Catom replacement.mp4"}, {"name": "08 Safe return", "title": "Safe return", "dur": 14, "poster": "Images/08 Safe return.png", "explain": "After the roof route check, a test command requests a return. The team takes the ladder down, rebuilds the bridge and crosses back.", "watch": "The last four Catoms recover the bridge. At the end, all 40 are in their original line.", "say": "We store each completed rotation and recheck its reverse before executing it. Fresh reports confirm the starting cells, orientations and connector links. A changed or blocked return route can stop the process.", "result": "2,339 reverse rotations", "raw": "", "shots": [["Smaller bridge test during return", "Simulator screenshots/08a Smaller bridge test during return.png"], ["Smaller bridge test restored", "Simulator screenshots/08b Smaller bridge test restored.png"]], "file": "Videos/08 Safe return.mp4"}];
+const get=id=>document.getElementById(id), player=get('player')
+let chosen=0
+const play=get('play'), seek=get('seek')
+function toggle(){if(player.paused)player.play().catch(()=>{});else player.pause()}
+function sync(){
+ const seconds=player.duration||0
+ const fmt=v=>'0:'+String(Math.round(v)).padStart(2,'0')
+ get('clock').textContent=fmt(player.currentTime)+' / '+fmt(seconds)
+ seek.value=seconds?Math.round(player.currentTime*1000/seconds):0
+ play.textContent=player.ended?'↻ Replay':player.paused?'▶ Play':'Ⅱ Pause'
+}
+player.onclick=toggle;play.onclick=toggle
+for(const evt of ['timeupdate','play','pause','loadedmetadata','ended','emptied'])player.addEventListener(evt,sync)
+seek.oninput=()=>{if(player.duration)player.currentTime=player.duration*seek.value/1000}
+get('expand').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else get('screen').requestFullscreen()}
+document.addEventListener('fullscreenchange',()=>get('expand').textContent=document.fullscreenElement?'Exit full screen':'Full screen')
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.target.closest('button,a,input')){e.preventDefault();toggle()}})
+function linkPhoto(pair){
+ const a=document.createElement('a'),img=document.createElement('img')
+ a.href=pair[1];a.target='_blank';a.rel='noopener';img.src=pair[1];img.alt=pair[0];a.append(img,pair[0]);return a
+}
+function choose(i,direct=false,autoplay=true){
+ chosen=i
+ const tour=i===-1
+ const clip=tour?{title:'The project in 42 seconds',file:'Quick tour.mp4',result:'Eight demonstrations',explain:'The team crosses a river, builds a ladder and returns. Separate tests show how the Catoms react when a reply is missing, a barrier appears or a motor fails.',watch:'Follow the orange bridge team, the blue rails and the gold rungs. In the failure test, C26 stays on the ground while C41 climbs.',say:'We tested both successful moves and situations where movement must stop. We can verify what happened from the recorded positions, approvals and attachment messages.',shots:[clips[0].shots[1],clips[1].shots[1],clips[5].shots[1],clips[6].shots[3]]}:clips[i]
+ get('direct').hidden=!clip.raw
+ get('replay').hidden=tour
+ get('replay').setAttribute('aria-pressed',String(!direct));get('direct').setAttribute('aria-pressed',String(direct))
+ get('image').href=tour?'Quick tour.mp4':clip.poster;get('image').textContent=tour?'Open MP4 ↗':'Open image ↗'
+ get('heading').textContent=clip.title
+ for(let [key,val] of Object.entries({info:clip.explain,watch:clip.watch,say:clip.say,result:clip.result}))get(key).textContent=val
+ get('extra').textContent=i===7?'These two screenshots show the smaller eight-Catom return test. The video follows all 40 Catoms.':i===2?'The simulator recording continues into a small climbing frame after the first rotation.':''
+ get('photos').replaceChildren(...clip.shots.map(linkPhoto))
+ document.querySelectorAll('.chapter').forEach((b,j)=>b.setAttribute('aria-current',String(i===j)))
+ player.poster=direct?'':clip.poster||clips[1].poster;player.src=direct?clip.raw:clip.file;player.load()
+ if(autoplay){player.play().catch(()=>{});if(player.getBoundingClientRect().top<0)player.scrollIntoView({block:'start'})}
+}
+clips.forEach((clip,i)=>{
+ const b=document.createElement('button');b.className='chapter'
+ const img=document.createElement('img');img.alt='';img.src=clip.poster
+ const label=document.createElement('div'),title=document.createElement('strong'),note=document.createElement('span')
+ title.textContent=clip.title;note.textContent=clip.name.slice(0,2)+'   ·   '+clip.dur+'s'+(clip.raw?'  +  recording':'')
+ label.append(title,note);b.append(img,label);b.onclick=()=>choose(i);get('chapters').append(b)
+})
+get('replay').onclick=()=>choose(chosen);get('direct').onclick=()=>choose(chosen,true);get('tour').onclick=()=>choose(-1)
+choose(0,false,false)
+</script>
+</body>
+</html>

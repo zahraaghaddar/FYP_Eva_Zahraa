@@ -1,0 +1,272 @@
+[
+  {
+    "case": "01_safe_endpoint",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "02_safe_other_endpoint",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "03_two_modules",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "04_middle_cut_vertex",
+    "passed": true,
+    "expected": "DISCONNECTS_REMAINDER"
+  },
+  {
+    "case": "05_occupied_destination",
+    "passed": true,
+    "expected": "TARGET_OCCUPIED"
+  },
+  {
+    "case": "06_same_cell",
+    "passed": true,
+    "expected": "TARGET_OCCUPIED"
+  },
+  {
+    "case": "07_bounds_x_negative",
+    "passed": true,
+    "expected": "TARGET_OUT_OF_BOUNDS"
+  },
+  {
+    "case": "07_bounds_x_upper",
+    "passed": true,
+    "expected": "TARGET_OUT_OF_BOUNDS"
+  },
+  {
+    "case": "07_bounds_y_negative",
+    "passed": true,
+    "expected": "TARGET_OUT_OF_BOUNDS"
+  },
+  {
+    "case": "07_bounds_y_upper",
+    "passed": true,
+    "expected": "TARGET_OUT_OF_BOUNDS"
+  },
+  {
+    "case": "07_bounds_z_negative",
+    "passed": true,
+    "expected": "TARGET_OUT_OF_BOUNDS"
+  },
+  {
+    "case": "07_bounds_z_upper",
+    "passed": true,
+    "expected": "TARGET_OUT_OF_BOUNDS"
+  },
+  {
+    "case": "08_unreachable_empty_cell",
+    "passed": true,
+    "expected": "NO_LEGAL_REVERSIBLE_ROTATION"
+  },
+  {
+    "case": "09_blocked_route",
+    "passed": true,
+    "expected": "NO_LEGAL_REVERSIBLE_ROTATION"
+  },
+  {
+    "case": "10_fixed_module",
+    "passed": true,
+    "expected": "FIXED_MODULE"
+  },
+  {
+    "case": "11_unknown_module",
+    "passed": true,
+    "expected": "UNKNOWN_MODULE"
+  },
+  {
+    "case": "12_disconnected_initial",
+    "passed": true,
+    "expected": "INITIAL_DISCONNECTED"
+  },
+  {
+    "case": "13_no_support",
+    "passed": true,
+    "expected": "INITIAL_REQUIRES_AT_LEAST_TWO_MODULES"
+  },
+  {
+    "case": "14_group_unsupported",
+    "passed": true,
+    "expected": "Group detachment is unsupported"
+  },
+  {
+    "case": "15_invalid_coordinates",
+    "passed": true,
+    "expected": "Each move requires"
+  },
+  {
+    "case": "16_multiple_requests",
+    "passed": true,
+    "expected": "Detachment example accepts exactly one explicit move"
+  },
+  {
+    "case": "17_orientation_00",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_01",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_02",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_03",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_04",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_05",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_06",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_07",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_08",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_09",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_10",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_11",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_12",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_13",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_14",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_15",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_16",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_17",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_18",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_19",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_20",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_21",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_22",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "17_orientation_23",
+    "passed": true,
+    "expected": "PASS DETACHMENT_COMPLETE"
+  },
+  {
+    "case": "prepare_timeout",
+    "passed": true,
+    "expected": "PIVOT_READY_TIMEOUT"
+  },
+  {
+    "case": "ready_timeout",
+    "passed": true,
+    "expected": "PIVOT_READY_TIMEOUT"
+  },
+  {
+    "case": "late_ready",
+    "passed": true,
+    "expected": "PIVOT_READY_TIMEOUT"
+  },
+  {
+    "case": "stale_prepare",
+    "passed": true,
+    "expected": "STALE_SCENE_DURING_PREPARE"
+  },
+  {
+    "case": "pivot_not_ready",
+    "passed": true,
+    "expected": "PIVOT_NOT_READY"
+  },
+  {
+    "case": "stale_after_ready",
+    "passed": true,
+    "expected": "STALE_SCENE_AT_DISPATCH"
+  },
+  {
+    "case": "busy_preparing",
+    "passed": true,
+    "expected": "Exactly one departure"
+  },
+  {
+    "case": "forged_ready",
+    "passed": true,
+    "expected": "Exactly one departure"
+  },
+  {
+    "case": "duplicate_ready",
+    "passed": true,
+    "expected": "Exactly one departure"
+  }
+]
